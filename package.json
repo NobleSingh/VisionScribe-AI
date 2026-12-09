@@ -1,0 +1,8 @@
+﻿{
+    "dependencies":  {
+                         "express":  "^4.18.2",
+                         "yarn":  "^1.22.19"
+                     },
+    "author":  "Noble Singh",
+    "license":  "MIT"
+}
